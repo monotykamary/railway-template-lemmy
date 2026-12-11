@@ -6,7 +6,7 @@ Deploy a production-ready **Lemmy** instance on Railway. Lemmy is an open-source
 
 A Lemmy deployment needs an API and federation server, server-rendered web UI, PostgreSQL database, persistent image service, and a shared public origin. This template provisions those components as five Railway services connected through private networking. Only the Proxy service is publicly exposed.
 
-The template pins Lemmy and Lemmy UI 0.19.21, Pict-rs 0.5.25, and Caddy 2.11.4. It generates independent administrator, media, and database secrets and persists both application data and uploaded media across redeployments.
+The template pins Lemmy and Lemmy UI 0.19.22, Pict-rs 0.5.25, and Caddy 2.11.4. It generates independent administrator, media, and database secrets and persists both application data and uploaded media across redeployments.
 
 ## Why Deploy Lemmy on Railway?
 
@@ -29,8 +29,8 @@ The template pins Lemmy and Lemmy UI 0.19.21, Pict-rs 0.5.25, and Caddy 2.11.4. 
 
 The template includes every required server-side dependency:
 
-- **Lemmy 0.19.21** — API, federation, moderation, and background jobs
-- **Lemmy UI 0.19.21** — responsive server-rendered web interface
+- **Lemmy 0.19.22** — API, federation, moderation, and background jobs
+- **Lemmy UI 0.19.22** — responsive server-rendered web interface
 - **Pict-rs 0.5.25** — persistent image uploads and thumbnails
 - **Postgres** — persistent application database
 - **Caddy 2.11.4 Proxy** — one public HTTPS origin for UI, API, media, and federation

@@ -1,4 +1,4 @@
-FROM dessalines/lemmy:0.19.21@sha256:839d72704b10d574a21dacab046d9369e241366e4092b950d801e821f779de29
+FROM docker.io/dessalines/lemmy:0.19.22@sha256:313babf09eff312200e5e21db77a80e090adacb9a34cbb478b53fff558f95716
 
 USER root
 COPY lemmy/entrypoint.sh /usr/local/bin/railway-lemmy-entrypoint
