@@ -25,7 +25,7 @@ site_name=$(escape_json "$LEMMY_SITE_NAME")
 cat > /config/config.hjson <<EOF
 {
   hostname: "$hostname"
-  bind: "0.0.0.0"
+  bind: "::"
   port: 8536
   tls_enabled: true
   cors_origin: "https://$hostname"
